@@ -50,7 +50,7 @@ if ($result->num_rows > 0) {
     echo json_encode(['status' => 'success', 'data' => $shops]);
 } else {
     // Fetch new data from Google Places API
-    $apiKey = 'AlzaSyYvPDusRqIWNRXaQ35Opy92K8XHbzLZ-WP';
+    $apiKey = 'API-KEY';
     $url = "https://maps.gomaps.pro/maps/api/place/nearbysearch/json?location=$latitude,$longitude&radius=$radius&type=$type&key=$apiKey";
 
     $response = @file_get_contents($url); // Suppress warnings
@@ -96,3 +96,4 @@ if ($result->num_rows > 0) {
 $conn->close();
 
 ?>
+
