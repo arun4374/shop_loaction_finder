@@ -1,0 +1,123 @@
+[
+    {
+      "img": "img1.jpg",
+      "restaurantName": "The Gourmet Kitchen",
+      "shopAddress": "123 Main Street, New York, NY 10001",
+      "rating": 4.5
+    },
+    {
+      "img": "img2.jpg",
+      "restaurantName": "Urban Spice",
+      "shopAddress": "456 Market Street, San Francisco, CA 94103",
+      "rating": 4.0
+    },
+    {
+      "img": "img3.jpg",
+      "restaurantName": "Ocean Breeze Diner",
+      "shopAddress": "789 Beach Road, Miami, FL 33139",
+      "rating": 3.8
+    },
+    {
+      "img": "img4.jpg",
+      "restaurantName": "Mountain View Cafe",
+      "shopAddress": "101 Hilltop Avenue, Denver, CO 80202",
+      "rating": 4.7
+    },
+    {
+      "img": "img5.jpg",
+      "restaurantName": "Sunset Grill",
+      "shopAddress": "202 Ocean Drive, Los Angeles, CA 90001",
+      "rating": 4.2
+    },
+    {
+      "img": "img6.jpg",
+      "restaurantName": "The Green Fork",
+      "shopAddress": "303 Forest Lane, Portland, OR 97204",
+      "rating": 4.1
+    },
+    {
+      "img": "img7.jpg",
+      "restaurantName": "Bistro Bella",
+      "shopAddress": "404 Broadway, Nashville, TN 37203",
+      "rating": 3.9
+    },
+    {
+      "img": "img8.jpg",
+      "restaurantName": "Savory Delights",
+      "shopAddress": "505 Maple Street, Austin, TX 78701",
+      "rating": 4.8
+    },
+    {
+      "img": "img9.jpg",
+      "restaurantName": "The Pasta House",
+      "shopAddress": "606 Elm Avenue, Chicago, IL 60601",
+      "rating": 4.3
+    },
+    {
+      "img": "img10.jpg",
+      "restaurantName": "Golden Spoon",
+      "shopAddress": "707 Palm Boulevard, Orlando, FL 32801",
+      "rating": 3.7
+    },
+    {
+      "img": "img11.jpg",
+      "restaurantName": "Harvest Table",
+      "shopAddress": "808 River Road, Cincinnati, OH 45202",
+      "rating": 4.6
+    },
+    {
+      "img": "img12.jpg",
+      "restaurantName": "Seaside Bites",
+      "shopAddress": "909 Shoreline Drive, San Diego, CA 92101",
+      "rating": 4.0
+    },
+    {
+      "img": "img13.jpg",
+      "restaurantName": "Cafe Aroma",
+      "shopAddress": "1010 Coffee Street, Seattle, WA 98101",
+      "rating": 3.5
+    },
+    {
+      "img": "img14.jpg",
+      "restaurantName": "The Golden Grill",
+      "shopAddress": "1111 Oak Lane, Atlanta, GA 30303",
+      "rating": 4.4
+    },
+    {
+      "img": "img15.jpg",
+      "restaurantName": "Crimson Flavors",
+      "shopAddress": "1212 Pine Avenue, Boston, MA 02108",
+      "rating": 4.7
+    },
+    {
+      "img": "img16.jpg",
+      "restaurantName": "The Hungry Traveler",
+      "shopAddress": "1313 Traveler's Lane, Dallas, TX 75201",
+      "rating": 4.1
+    },
+    {
+      "img": "img17.jpg",
+      "restaurantName": "Blueberry Bistro",
+      "shopAddress": "1414 Berry Road, Minneapolis, MN 55401",
+      "rating": 3.6
+    },
+    {
+      "img": "img18.jpg",
+      "restaurantName": "Sapphire Dining",
+      "shopAddress": "1515 Sapphire Street, Las Vegas, NV 89101",
+      "rating": 4.9
+    },
+    {
+      "img": "img19.jpg",
+      "restaurantName": "Golden Harvest",
+      "shopAddress": "1616 Orchard Lane, Philadelphia, PA 19102",
+      "rating": 4.2
+    },
+    {
+      "img": "img20.jpg",
+      "restaurantName": "Rustic Charm Cafe",
+      "shopAddress": "1717 Rustic Avenue, Charlotte, NC 28202",
+      "rating": 3.8
+    }
+  ]
+  
